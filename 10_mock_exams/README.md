@@ -1,0 +1,3 @@
+# 10_mock_exams — folder guide
+
+This folder holds the five full-length mock exams (45 questions each) for the Databricks Certified Generative AI Engineer Associate; the question files contain **no answers** — every answer key lives in `answers/` (one `MOCK_N_KEY.md` per mock, with explanations, decision rules, domains, and a scoring worksheet), and you must not open a key until you have finished the corresponding mock under a strict **90-minute timer**. Start with `MOCK_ANSWERS.md` for how the 5-mock ladder is sequenced, the scoring bands, the ≥85%-twice booking gate, and the K/C/D/R/T/M error-classification workflow that feeds `../12_final_revision/MISTAKE_LOG.md`.

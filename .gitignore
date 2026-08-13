@@ -1,0 +1,5 @@
+.DS_Store
+
+# Databricks official exam guide — copyrighted, not ours to redistribute.
+# Download free from databricks.com (link in 13_sources/SOURCES.md)
+13_sources/*.pdf
